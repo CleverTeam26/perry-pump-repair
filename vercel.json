@@ -1,4 +1,96 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/financing",
+      "destination": "/pricing#financing",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/gallery",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/benefits-of-workhorse-solar-pump-installation",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/harnessing-renewable-energy-with-workhorse-solar-pumps",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/constant-pressure-systems-raiford-fl",
+      "destination": "/constant-pressure-systems",
+      "permanent": true
+    },
+    {
+      "source": "/irrigation-pump-repair-hawthorne-fl",
+      "destination": "/irrigation-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/irrigation-pump-repair-keystone-heights-fl",
+      "destination": "/irrigation-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/irrigation-pump-repair-melrose-fl",
+      "destination": "/irrigation-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/jet-pump-repair-starke-fl",
+      "destination": "/jet-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/pond-pump-repair-keystone-heights-fl",
+      "destination": "/pond-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/submersible-pump-repair-waldo-fl",
+      "destination": "/submersible-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/water-treatment-high-springs-fl",
+      "destination": "/water-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/water-treatment-newberry-fl",
+      "destination": "/water-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/well-inspections-alachua-fl",
+      "destination": "/well-inspections",
+      "permanent": true
+    },
+    {
+      "source": "/well-inspections-lake-city-fl",
+      "destination": "/well-inspections",
+      "permanent": true
+    },
+    {
+      "source": "/wellhead-extension-cap-and-seal-repair-bell-fl",
+      "destination": "/wellhead-extension-and-repair",
+      "permanent": true
+    }
+  ]
 }
